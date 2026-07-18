@@ -1,6 +1,6 @@
-# LangChain Demo with LLaMA2 + Streamlit
+# LangChain Demo with qwen2.5:3b + Streamlit
 
-This project demonstrates how to build a simple chatbot using **LangChain**, **Streamlit**, and **Ollama’s LLaMA2 model**. It uses a prompt template to structure queries and displays responses in a Streamlit web app.
+This project demonstrates how to build a simple chatbot using **LangChain**, **Streamlit**, and **Ollama’s qwen2.5:3b model**. It uses a prompt template to structure queries and displays responses in a Streamlit web app.
 
 ---
 
